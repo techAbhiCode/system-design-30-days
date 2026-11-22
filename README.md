@@ -30,13 +30,14 @@ Learning Low-Level Design, Design Patterns, UML, and Real-World System Design th
 | 21 | Proxy Pattern | ✅ |
 | 22 | Chain of Responsibility Pattern | ✅ |
 | 23 | Build Payment Gateway System | ✅ |
-| 24 | Bridge Pattern + Discount Coupon Engine | ✅ |
-| 25 | Build Zepto Inventory System | ⬜ |
-| 26 | Builder Pattern + Iterator Pattern | ⬜ |
-| 27 | Flyweight Pattern + Prototype Pattern | ⬜ |
-| 28 | State Pattern + Visitor Pattern | ⬜ |
-| 29 | Memento Pattern + Null Object Pattern | ⬜ |
-| 30 | Final Projects: Splitwise + TicTacToe + Snake & Ladder + Chess + Mediator Review | ⬜ |
+| 24 | Discount Coupon Engine | ✅ |
+| 25 | Bridge Pattern | ✅ |
+| 26 | Build Zepto Inventory System | ⬜ |
+| 27 | Builder Pattern + Iterator Pattern | ⬜ |
+| 28 | Flyweight Pattern + Prototype Pattern | ⬜ |
+| 29 | State Pattern + Visitor Pattern | ⬜ |
+| 30 | Memento Pattern + Null Object Pattern | ⬜ |
+| 31 | Final Projects: Splitwise + TicTacToe + Snake & Ladder + Chess + Mediator Review | ⬜ |
 
 ---
 
