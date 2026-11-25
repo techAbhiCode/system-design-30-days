@@ -32,7 +32,7 @@ Learning Low-Level Design, Design Patterns, UML, and Real-World System Design th
 | 23 | Build Payment Gateway System | ✅ |
 | 24 | Discount Coupon Engine | ✅ |
 | 25 | Bridge Pattern | ✅ |
-| 26 | Build Zepto Inventory System | ⬜ |
+| 26 | Build Zepto Inventory System | ✅ |
 | 27 | Builder Pattern + Iterator Pattern | ⬜ |
 | 28 | Flyweight Pattern + Prototype Pattern | ⬜ |
 | 29 | State Pattern + Visitor Pattern | ⬜ |
